@@ -2,7 +2,7 @@
 base url : (undefined yet)<br><br>
 
 * Home
-  * [GET] <a href= "">Searched music lists</a>
+  * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Searched music lists</a>
   * [POST] Youtube url
   * [POST] Upload file
 
