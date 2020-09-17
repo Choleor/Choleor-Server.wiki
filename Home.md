@@ -11,4 +11,3 @@ base url : (undefined yet)<br><br>
 
 * Choreography candidate
   * [GET] 6 candidate videos
-  * [GET] 10 candidate videos
