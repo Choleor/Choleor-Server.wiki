@@ -13,4 +13,4 @@ base url : (undefined yet)<br><br>
    * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">6 candidate videos</a>
  
 * Choreography selected
-   * [POST]<a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Music selected</a>
+   * [POST]<a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Final cross-edited video</a>
