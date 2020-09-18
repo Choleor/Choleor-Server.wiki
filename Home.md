@@ -7,7 +7,7 @@ base url : (undefined yet)<br><br>
    * [POST] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Upload file</a>
 
 * Check music
-   * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Wav file</a>
+   * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Music interval selection</a>
 
 * Choreography candidate
    * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">6 candidate videos</a>
