@@ -2,10 +2,10 @@
 base url : (undefined yet)<br><br>
 
 * Home - Select music for making choreography
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Search-song-info-lists-for-auto-completion">Get music lists for auto-completion</a>
-   * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Selected-music-from-auto-completion">Selected music info from Auto-completion</a>
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Embed-Youtube-url">Embed Youtube Url</a>
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Upload-audio-file">Upload audio file</a>
+   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/1.1.1-%5BGET%5D-Get-song-lists-for-auto-complete">Get song lists for auto-complete</a>
+   * `POST` <a href="https://github.com/Choleor/Choleor-Server/wiki/1.1.2-%5BPOST%5D-Select-music-with-info">Select music with info</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/1.2-%5BPOST%5D-Select-music-with-youtube-url">Select music with youtube url</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/1.3-%5BPOST%5D-Select-music-with-upload-file">Select music with upload file</a>
 
 * Settings for songs
    * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-chosen-audio-file">Get chosen audio file</a>
