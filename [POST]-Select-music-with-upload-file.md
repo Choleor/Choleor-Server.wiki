@@ -2,7 +2,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /home/upload/ | upload file |
+| `POST` | /select/upload/ | upload file |
 
 ### 📧 Request Header
 ```
