@@ -4,23 +4,23 @@
 |:---:|:---:|:---:|
 | `POST` | /home/upload/ | upload file |
 
-### Request Header
+### 📧 Request Header
 ```
 Content-Type: multipart/form-data
 ```
 
-### Request Body
+### ✉️ Request Body
 ```
 audio file from user
 ```
 
-### Response Header
+### 📧 Response Header
 ```
 Content-Type: application/json
 ```
 
-### Response Body
-### Success
+### ✉️ Response Body
+### 😄 Success
 ```json
 {
     "status": 200,
@@ -28,7 +28,7 @@ Content-Type: application/json
 }
 ```
 
-### Not Found Error
+### 🤦 Not Found Error
 ```json
 {
     "status": 404,
