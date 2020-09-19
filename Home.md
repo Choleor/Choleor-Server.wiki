@@ -12,7 +12,7 @@ base url : (undefined yet)<br><br>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/2.2-%5BPOST%5D-Insert-interval-information">Insert interval information of the audio</a>
 
 * Make choreography
-   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.1-%5BGET%5D-6-candidate-videos">Get recommended choreography video lists</a>
+   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.1-%5BGET%5D-Get-recommended-choreography-video-lists">Get recommended choreography video lists</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.2-%5BPOST%5D-s">Select choreography by each interval</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.3-%5BPOST%5D-s">Update choreography selection</a>
  
