@@ -2,19 +2,18 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---|:---:|:---:|
-| `POST` | /select/search | Get recommended song information lists |
+| `GET` | /select/search?query=검색어 | Get recommended song information lists |
 
 ### 📧 Request Header
 ```
 Content-Type: application/json
 ```
 
-### ✉️ Request Body
-```json
-{
-    "search_content": "Ba"
-}
-```
+### ✉️ Request Query
+| METHOD | TYPE | DESCRIPTION | ETC |
+|:---|:---:|:---:|:---:|
+| `query` | String | 검색할 음악제목/아티스트 정보 | NOT-NULL
+
 ### 📧 Response Header
 ```
 Content-Type: application/json
