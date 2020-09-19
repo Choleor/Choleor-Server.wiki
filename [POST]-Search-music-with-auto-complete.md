@@ -11,7 +11,7 @@ Content-Type: application/json
 
 ### ✉️ Request Query
 | KEY | TYPE | DESCRIPTION | ETC |
-|:---|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|
 | `query` | String | 검색할 음악제목/아티스트 정보 | NOT-NULL
 
 ### 📧 Response Header
