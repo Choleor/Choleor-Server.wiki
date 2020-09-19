@@ -36,8 +36,6 @@ Content-Type: application/json
 }
 ```
 
-```
-
 ### Internal Server Error
 ```json
 {
