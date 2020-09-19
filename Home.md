@@ -9,7 +9,7 @@ base url : (undefined yet)<br><br>
 
 * Select in detail
    * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-chosen-audio-file">Get chosen audio file</a>
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Music-interval-selected">Insert music interval</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Insert-interval-info">Insert interval information</a>
 
 * Choreography candidate
    * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-6-candidate-videos">Get 6 candidate videos</a>
