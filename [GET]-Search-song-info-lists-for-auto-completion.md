@@ -66,6 +66,7 @@ Content-Type: application/json
     "data" : {
              }
 }
+```
 
 ### Internal Server Error
 ```json
