@@ -7,12 +7,14 @@ base url : (undefined yet)<br><br>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Embed-Youtube-url">Embed Youtube Url</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Upload-audio-file">Upload audio file</a>
 
-* Select in detail
+* Settings for songs
    * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-chosen-audio-file">Get chosen audio file</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Insert-interval-info">Insert interval information</a>
 
-* Choreography candidate
-   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-6-candidate-videos">Get 6 candidate videos</a>
+* Select choreography
+   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.0-%5BGET%5D-6-candidate-videos">Get 6 candidate videos</a>
+   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.0-%5BPOST%5D-s">Select choreography by interval</a>
+
  
 * Choreography selected
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Get-final-cross-edited-video">Get final cross-edited video</a>
