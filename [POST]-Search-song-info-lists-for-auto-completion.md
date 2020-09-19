@@ -2,7 +2,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---|:---:|:---:|
-| `GET` | /home/search | Get recommended song information lists |
+| `POST` | /home/search | Get recommended song information lists |
 
 ### Request Header
 ```
