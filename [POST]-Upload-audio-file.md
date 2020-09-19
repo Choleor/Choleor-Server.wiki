@@ -11,7 +11,7 @@ Content-Type: multipart/form-data
 
 ### Request Body
 ```
-file
+audio file from user
 ```
 
 ### Response Header
