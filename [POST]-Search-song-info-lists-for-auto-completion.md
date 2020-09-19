@@ -70,6 +70,14 @@ Content-Type: application/json
 }
 ```
 
+### Bad Request
+```json
+{
+    "status": 400,
+    "message": "Null answer"
+}
+```
+
 ### API Server Error (추후 추가)
 ```json
 {
