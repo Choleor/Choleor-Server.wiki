@@ -2,9 +2,10 @@
 base url : (undefined yet)<br><br>
 
 * Home
-   * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Searched music lists</a>
+   * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Searched-Song-Lists">Searched music lists for Auto-completion</a>
+   * [POST] <a href="">Selected music</a> 
    * [POST] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Youtube-url">Youtube url</a>
-   * [POST] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Upload-file">Upload file</a>
+   * [POST] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Upload-file">Upload music src file</a>
 
 * Check music
    * [GET] <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Music-interval-selected">Music interval selection</a>
