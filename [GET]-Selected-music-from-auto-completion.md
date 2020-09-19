@@ -4,23 +4,23 @@
 |:---:|:---:|:---:|
 | `GET` | /home/search/:song_idx | selected song_idx after click search button |
 
-### Request Header
+### 📧 Request Header
 ```
 Content-Type: application/json
 ```
 
-### Request Body
+### ✉️ Request Body
 ```
 NONE
 ```
 
-### Response Header
+### 📧 Response Header
 ```
 Content-Type: application/json
 ```
 
-### Response Body
-### Success
+### ✉️ Response Body
+### 😄 Success
 ```json
 {
     "status": 200,
@@ -28,7 +28,7 @@ Content-Type: application/json
 }
 ```
 
-### Access Failure (추후 보완)
+### 🤦 Access Failure (추후 보완)
 ```json
 {
     "status": 400,
@@ -36,10 +36,10 @@ Content-Type: application/json
 }
 ```
 
-### Internal Server Error
+### 🤦 Internal Server Error
 ```json
 {
     "status": 500,
-    "message": "서버 내부 에러"
+    "message": "Internal sever error"
 }
 ```
