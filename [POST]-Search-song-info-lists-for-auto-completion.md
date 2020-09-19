@@ -8,6 +8,18 @@
 ```
 Content-Type: application/json
 ```
+
+### Request Body
+```json
+{
+    "search_content": "Ba"
+}
+```
+### Response Header
+```
+Content-Type: application/json
+```
+
 ### Response Body
 | key | type | DESCRIPTION |
 |:---|:---:|:---:|
