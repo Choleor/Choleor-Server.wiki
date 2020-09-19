@@ -9,7 +9,7 @@ base url : (undefined yet)<br><br>
 
 * Settings for songs
    * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/2.1-%5BGET%5D-Get-chosen-audio-file">Get chosen audio file</a>
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Insert-interval-information">Insert interval information of the audio</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/2.2-%5BPOST%5D-Insert-interval-information">Insert interval information of the audio</a>
 
 * Make choreography
    * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.0-%5BGET%5D-6-candidate-videos">Get recommended choreography video lists</a>
