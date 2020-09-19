@@ -4,30 +4,30 @@
 |:---|:---:|:---:|
 | `POST` | /home/search | Get recommended song information lists |
 
-### Request Header
+### 📧 Request Header
 ```
 Content-Type: application/json
 ```
 
-### Request Body
+### ✉️ Request Body
 ```json
 {
     "search_content": "Ba"
 }
 ```
-### Response Header
+### 📧 Response Header
 ```
 Content-Type: application/json
 ```
 
-### Response Body
+### ✉️ Response Body
 | key | type | DESCRIPTION |
 |:---|:---:|:---:|
 | song_idx | String | index for meta_song |
 | song_title | String | title of song |
 | song_artist | String | artist of song |
 
-### Success - Existing matching lists (Max 4)
+### 😄 Success - Existing matching lists (Max 4)
 ```json
 {
     "status": 200,
@@ -57,7 +57,7 @@ Content-Type: application/json
 }
 ```
 
-### Success - No matching lists
+### 😄 Success - No matching lists
 ```json
 {
     "status": 204,
@@ -70,7 +70,7 @@ Content-Type: application/json
 }
 ```
 
-### Bad Request
+### 🤦 Bad Request
 ```json
 {
     "status": 400,
@@ -78,7 +78,7 @@ Content-Type: application/json
 }
 ```
 
-### API Server Error (추후 추가)
+### 🤦 API Server Error (추후 추가)
 ```json
 {
     "status": ,
@@ -88,7 +88,7 @@ Content-Type: application/json
 }
 ```
 
-### Internal Server Error
+### 🤦 Internal Server Error
 ```json
 {
     "status": 500,
