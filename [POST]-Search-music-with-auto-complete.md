@@ -1,7 +1,7 @@
 ## Search song info lists for auto-completion
 
 | METHOD | PATH | DESCRIPTION |
-|:---|:---:|:---:|
+|:---:|:---:|:---:|
 | `GET` | /select/search?query=검색어 | Get recommended song information lists |
 
 ### 📧 Request Header
