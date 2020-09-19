@@ -2,7 +2,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `GET` | /home/search/:song_idx | selected song_idx after click search button |
+| `POST` | /home/search/ | send selected song_idx after click next button |
 
 ### 📧 Request Header
 ```
@@ -41,5 +41,13 @@ Content-Type: application/json
 {
     "status": 500,
     "message": "Internal sever error"
+}
+```
+
+### 🤦 Database Error
+```json
+{
+    "status": 600,
+    "message": "Database insertion failed"
 }
 ```
