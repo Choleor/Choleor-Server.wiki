@@ -1,7 +1,7 @@
 ## Selected music
 
 | METHOD | PATH | DESCRIPTION |
-|:---|:---:|:---:|
+|:---:|:---:|:---:|
 | `POST` | /home/search/:song_idx | selected song_idx after click search button |
 
 ### Request Header
