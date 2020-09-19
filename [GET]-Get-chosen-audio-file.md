@@ -2,7 +2,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `GET` | /home/search/:song_idx | bring |
+| `GET` | /select/audio-file | bring |
 
 ### 📧 Request Header
 ```
