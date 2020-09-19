@@ -5,25 +5,25 @@
 |:---:|:---:|:---:|
 | `POST` | /home/embed/ | selected song_idx after click search button |
 
-### Request Header
+### 📧 Request Header
 ```
 Content-Type: application/json
 ```
 
-### Request Body
+### ✉️ Request Body
 ```json
 {
     "search_content" : "https://www.youtube.com/watch?v=cqjNuSkbO6A"
 }
 ```
 
-### Response Header
+### 📧 Response Header
 ```
 Content-Type: application/json
 ```
 
-### Response Body
-### Success
+### ✉️ Response Body
+### 😄 Success
 ```json
 {
     "status": 200,
@@ -31,7 +31,7 @@ Content-Type: application/json
 }
 ```
 
-### Not Acceptable Error
+### 🤦 Not Acceptable Error
 ```json
 {
     "status": 406,
@@ -39,7 +39,7 @@ Content-Type: application/json
 }
 ```
 
-### Internal Server Error
+### 🤦 Internal Server Error
 ```json
 {
     "status": 500,
