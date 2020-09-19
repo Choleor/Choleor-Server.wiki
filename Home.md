@@ -1,17 +1,18 @@
 ## API Specifications
 base url : (undefined yet)<br><br>
 
-* Home - User input for audio source
+* Home - Select music for making choreography
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Search-song-info-lists-for-auto-completion">Searched music lists for Auto-completion</a>
+   * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Selected-music-from-auto-completion">Selected music info from Auto-completion</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Embed-Youtube-url">Embed Youtube Url</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Upload-audio-file">Upload audio file</a>
 
-* Music interval selection
-   * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Selected-music-from-auto-completion">Selected music from Auto-completion</a>
-   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Music-interval-selected">Music interval selection</a>
+* Select in detail
+   * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-chosen-audio-file">Get chosen audio file</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Music-interval-selected">Insert music interval</a>
 
 * Choreography candidate
-   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-6-candidate-videos">6 candidate videos</a>
+   * `GET` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Get-6-candidate-videos">Get 6 candidate videos</a>
  
 * Choreography selected
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Final-cross-edited-video">Final cross-edited video</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Get-final-cross-edited-video">Get final cross-edited video</a>
