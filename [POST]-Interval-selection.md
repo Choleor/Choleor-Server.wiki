@@ -12,8 +12,8 @@ Content-Type: application/json
 ### ✉️ Request Body
 ```json
 {
-    "start" : "35.73",
-    "end" : "120.64"
+    "music_start" : "35.73",
+    "music_end" : "120.64"
 }
 ```
 
