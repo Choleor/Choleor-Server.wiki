@@ -2,7 +2,7 @@
 base url : (undefined yet)<br><br>
 
 * Home - Select music for making choreography
-   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Search-song-info-lists-for-auto-completion">Searched music lists for Auto-completion</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Search-song-info-lists-for-auto-completion">Get music lists for auto-completion</a>
    * `GET` <a href="https://github.com/Choleor/Choleor-Server/wiki/%5BGET%5D-Selected-music-from-auto-completion">Selected music info from Auto-completion</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Embed-Youtube-url">Embed Youtube Url</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/%5BPOST%5D-Upload-audio-file">Upload audio file</a>
