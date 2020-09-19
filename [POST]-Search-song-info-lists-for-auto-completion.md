@@ -27,7 +27,7 @@ Content-Type: application/json
 | song_title | String | title of song |
 | song_artist | String | artist of song |
 
-### Success - If there's matching lists [Max 4 songs]
+### Success - Existing matching lists (Max 4)
 ```json
 {
     "status": 200,
@@ -57,7 +57,7 @@ Content-Type: application/json
 }
 ```
 
-### Success - If there's no matching lists
+### Success - No matching lists
 ```json
 {
     "status": 204,
