@@ -10,7 +10,7 @@ base url : (undefined yet)<br><br>
 
 * Make choreography
    * `POST` <a href="https://github.com/Choleor/Choleor-Server/wiki/3.1-%5BPOST%5D-Get-thumbnails-of-6-recommended-videos">Get thumbnails of 6 video lists 
-   * `POST` <a href="https://github.com/Choleor/Choleor-Server/wiki/3.1-%5BPOST%5D-Get-one-of-the-recommended-choreography-videos">Get one of the recommended choreography videos</a>
+   * `POST` <a href="https://github.com/Choleor/Choleor-Server/wiki/3.2-%5BPOST%5D-Get-one-of-the-recommended-choreography-videos">Get one of the recommended choreography videos</a>
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/3.2-%5BPOST%5D-s">Select choreography by each interval</a>
  
 * Get final choreography video
