@@ -2,7 +2,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /audio/interval/ | interval to make choreography |
+| `POST` | /audio/interval | interval to make choreography |
 
 ### 📧 Request Header
 ```
