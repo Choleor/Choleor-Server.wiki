@@ -2,7 +2,7 @@
 
 | METHOD | PATH | DESCRIPTION |
 |:---:|:---:|:---:|
-| `POST` | /choreo/result/show | Get final cross-edited video after selection finished |
+| `POST` | /choreo/result | Get final cross-edited video after selection finished |
 
 ### 📧 Request Header
 ```
@@ -39,7 +39,7 @@ Content-Type: multipart/data-form
 ```json
 {
     "status": 200,
-    "message": "비디오 썸네일 가져오기 성공",
+    "message": "최종 비디오 가져오기 성공",
     "data": {
             "result_video": .mp4
             }
