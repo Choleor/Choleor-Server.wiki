@@ -14,3 +14,4 @@ base url : (undefined yet)<br><br>
  
 * Get final choreography video
    * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/4.1-%5BPOST%5D-Show-final-choreography-video">Show final choreography video</a>
+   * `POST` <a href= "https://github.com/Choleor/Choleor-Server/wiki/4.2-%5BPOST%5D-Download-final-choreography-video">Download final choreography video</a>
