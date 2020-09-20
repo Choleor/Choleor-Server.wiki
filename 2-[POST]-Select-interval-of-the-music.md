@@ -30,7 +30,7 @@ Content-Type: application/json
     "message": "Insertion success",
     "data": {
             "start_song_piece_id": "q0wlek2k8a_9",
-            "song_piece_number" : "17"
+            "song_piece_number" : 17
             }
 }
 ```
