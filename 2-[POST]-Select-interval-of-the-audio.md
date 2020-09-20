@@ -12,7 +12,7 @@ Content-Type: application/json
 ### ✉️ Request Body
 ```json
 {
-    "metasong_id" : "ws9obk0skm9"
+    "metasong_id" : "ws9obk0skm9",
     "song_start" : 35.73,
     "song_end" : 120.64
 }
