@@ -12,7 +12,7 @@ Content-Type: application/json
 ### ✉️ Request Body
 | key | type | DESCRIPTION |
 |:---|:---:|:---:|
-| metasong_piece_start_id | String | starting piece id of metasong |
+| audio_slice_start_id | String | starting piece id of metasong |
 | interval_number | int | number of intervals(or stages) |
 | selected_choreo_id | List | lists of selected chreography ids |
 
