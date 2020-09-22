@@ -12,15 +12,15 @@ Content-Type: application/json
 ### ✉️ Request Body
 ```json
 {
-    "metasong_id" : "ws9obk0skm9",
-    "song_start" : 35.73,
-    "song_end" : 120.64
+    "audio_id" : "ws9obk0skm9",
+    "start" : 35.73,
+    "end" : 120.64
 }
 ```
 
 ### 📧 Response Header
 ```
-Content-Type: application/json
+Content-Type: multimedia/form-data
 ```
 
 ### ✉️ Response Body
@@ -30,8 +30,17 @@ Content-Type: application/json
     "status": 201,
     "message": "Insertion success",
     "data": {
-            "start_song_piece_id": "q0wlek2k8a_9",
-            "song_piece_number" : 17
+            "start_audio_slice_id": "q0wlek2k8a_9",
+            "interval_number" : 17,
+            "thumbnail": {
+                         "choreo1": ["wlldkfjdfj_8", wlldkfjdfj_8.jpg],
+                         "choreo2": ["ckskq03k_20", ckskq03k_20.jpg],
+                         "choreo3": ["dkfj3kd0_28", dkfj3kd0_28.jpg],
+                         "choreo4": ["qqllzzkl9_3", qqllzzkl9_3.jpg],
+                         "choreo5": ["zpdk1e2k4_15", zpdk1e2k4_15.jpg],
+                         "choreo6": ["vm-0diqk_7", vm-0diqk_7.jpg]
+                         },
+            "first_video": .mp4
             }
 }
 ```
