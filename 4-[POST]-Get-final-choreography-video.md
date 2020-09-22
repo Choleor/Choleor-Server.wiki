@@ -19,7 +19,7 @@ Content-Type: application/json
 ```json
 {
     "audio_slice_start_id": "q0wlek2k8a_9",
-    "interval_number": 17
+    "interval_number": 17,
     "choreo_slice_id": [
                            "qoiql902mnbd_29",
                            "slddsl-4abo_3",
